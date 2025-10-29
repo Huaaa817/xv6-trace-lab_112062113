@@ -1,0 +1,15 @@
+
+xv6 kernel is booting
+
+hart 1 starting
+hart 2 starting
+init: starting sh
+$ strace grep hello README
+[pid 4] exec("grep") = 3
+[pid 4] open("README") = 3
+[pid 4] read(3) = 1023
+[pid 4] read(3) = 991
+[pid 4] read(3) = 324
+[pid 4] read(3) = 0
+[pid 4] close(3) = 0
+$ qemu-system-riscv64: terminating on signal 15 from pid 43599 (make)

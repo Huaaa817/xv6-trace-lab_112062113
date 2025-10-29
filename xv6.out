@@ -1,0 +1,17 @@
+
+xv6 kernel is booting
+
+hart 2 starting
+hart 1 starting
+init: starting sh
+$ strace mkdir 0Zqrho0Z
+[pid 4] exec("mkdir") = 2
+[pid 4] mkdir("0Zqrho0Z") = 0
+$ strace echo > 0Zqrho0Z/4QX1ut1b
+[pid 6] exec("echo") = 1
+$ strace mkdir 0Zqrho0Z/0rTlMnaq
+[pid 8] exec("mkdir") = 2
+[pid 8] mkdir("0Zqrho0Z/0rTlMnaq") = 0
+$ strace echo > 0Zqrho0Z/0rTlMnaq/4QX1ut1b
+[pid 10] exec("echo") = 1
+$ qemu-system-riscv64: terminating on signal 15 from pid 43716 (make)
